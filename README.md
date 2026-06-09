@@ -1,5 +1,5 @@
-# Minetest 5.0+ mod: cake
-Adds delicious cakes to Minetest!
+# Luanti v5.0+ mod: cake
+Adds delicious cakes to Luanti!
 
 ## License
 Copyright (c) 2015 MrIbby <siribby@outlook.com>
