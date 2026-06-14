@@ -1,4 +1,4 @@
-# Luanti v5.0+ mod: cake
+# cake
 Adds delicious cakes to Luanti!
 
 ## License
